@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LUMEN — A focus-first digital workspace for people who build things.">
+    <title>LUMEN — Focus First</title>
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="antialiased">
+    
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                A place to think clearly
+            </h1>
+            <p class="hero-subtitle">
+                A digital workspace for people who build things
+            </p>
+            <a href="#waitlist" class="hero-cta">
+                Join Early Access
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section id="trust" class="trust-section">
+        <div class="trust-container">
+            <div class="trust-statement">
+                <p>Great tools don't shout.</p>
+            </div>
+            <div class="trust-statement">
+                <p>They respect your attention.</p>
+            </div>
+            <div class="trust-statement">
+                <p>Focus is not a feature—it's a foundation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section id="problem" class="problem-section">
+        <div class="problem-container">
+            <div class="problem-statement" data-problem="1">
+                <p>Every notification<br>steals a decision.</p>
+            </div>
+            <div class="problem-statement" data-problem="2">
+                <p>Every dashboard<br>creates noise.</p>
+            </div>
+            <div class="problem-statement" data-problem="3">
+                <p>Every feature<br>fragments attention.</p>
+            </div>
+            <div class="problem-statement" data-problem="4">
+                <p>Productivity tools<br>made you less productive.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section id="solution" class="solution-section">
+        <div class="solution-container">
+            <h2 class="solution-title">
+                What if work felt calm again?
+            </h2>
+            <div class="solution-content">
+                <p>LUMEN is not another productivity tool.</p>
+                <p>It's an environment designed for depth.</p>
+                <p>A workspace that protects your focus.</p>
+                <p>A place built for thinking, not reacting.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Principles Section -->
+    <section id="principles" class="principles-section">
+        <div class="principles-container">
+            <div class="principle">
+                <h3>Distraction-free<br>by design</h3>
+                <p>No notifications. No badges. No urgent red dots demanding attention. Just you and your work.</p>
+            </div>
+            <div class="principle">
+                <h3>Focus-first<br>interface</h3>
+                <p>Every element earns its place. Every interaction respects your flow. Nothing flashy. Nothing loud.</p>
+            </div>
+            <div class="principle">
+                <h3>Less,<br>but better</h3>
+                <p>Fewer features. More clarity. Built for people who value depth over speed.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Interactive Moment -->
+    <section id="interactive" class="interactive-section">
+        <canvas id="interactive-canvas"></canvas>
+        <div class="interactive-content">
+            <p class="interactive-label">Move gently</p>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section id="cta" class="cta-section">
+        <div class="cta-container">
+            <h2 class="cta-title">
+                Build better workdays.<br>Start with focus.
+            </h2>
+            <form id="waitlist-form" class="waitlist-form">
+                <input 
+                    type="email" 
+                    placeholder="Your email" 
+                    required
+                    class="waitlist-input"
+                    aria-label="Email address"
+                >
+                <button type="submit" class="waitlist-button">
+                    Join Early Access
+                </button>
+            </form>
+            <p class="cta-note">Early access opens Q1 2026</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">LUMEN</div>
+            <div class="footer-links">
+                <a href="mailto:hello@lumen.space">Contact</a>
+                <a href="#privacy">Privacy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/framer-motion@11/dist/framer-motion.js"></script>
+    <script src="main.js" defer></script>
+</body>
+</html>
